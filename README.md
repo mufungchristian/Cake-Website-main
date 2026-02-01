@@ -1,2 +1,8 @@
-# Cake-Website-main
-A bakery website with animated sections, product showcases, and modern UI elements for food businesses.  Technologies Used:  HTML  CSS  Bootstrap  AOS / Animate.css  Category: Business / Food Website
+# Cake-Website
+
+All dependencies files are here you can download 
+
+and
+
+follow up with the video for **index.html** and **style.css**
+
